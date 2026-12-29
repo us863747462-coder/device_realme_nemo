@@ -15,19 +15,3 @@
     "target_path" : "kernel/realme/nemo"
   },
   {
-    "repository"  : "Evolution-X-Devices/device_mediatek_sepolicy_vndr",
-    "branch"      : "bka-legacy",
-    "remote"      : "github-non-los",
-    "target_path" : "device/mediatek/sepolicy_vndr"
-  },
-  {
-    "repository"  : "hardware_dolby",
-    "branch"      : "bka",
-    "target_path" : "hardware/dolby"
-  },
-  {
-    "repository"  : "packages_apps_ViPER4AndroidFX",
-    "branch"      : "bka",
-    "target_path" : "packages/apps/ViPER4AndroidFX"
-  }
-]
